@@ -2,7 +2,7 @@
 
 [← Profile overview](README.md) · [Research and evidence](https://mikoto-style.co.jp/en/research/) · [ORCID (`0009-0000-9146-6399`)](https://orcid.org/0009-0000-9146-6399)
 
-All 11 manuscripts listed below are **research preprints published on Figshare and have not undergone peer review**. Each entry cites its **version-pinned DOI** (`.v1`, `.v2`, or `.v3`) alongside any bundled or separately deposited reproducibility archives (6 companion items: 5 datasets and 1 software package, for **17 version-pinned DOIs** in total). Preprints and datasets are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); companion software archive `10.6084/m9.figshare.33472249.v1` is licensed under [MIT](https://opensource.org/licenses/MIT). Metadata verified against the public Figshare REST API on 2026-11-21 (UTC).
+All 11 manuscripts listed below are **research preprints published on Figshare and have not undergone peer review**. Each entry cites its **version-pinned DOI** (`.v1`, `.v2`, or `.v3`) alongside any bundled or separately deposited reproducibility archives (7 companion items: 6 datasets and 1 software package, for **18 version-pinned DOIs** in total). Preprints and datasets are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); companion software archive `10.6084/m9.figshare.33472249.v1` is licensed under [MIT](https://opensource.org/licenses/MIT). Metadata verified against the public Figshare and DataCite REST APIs on 2026-12-05 (UTC).
 
 ## 1. Stateful Systems, Audit Machines, and Certificate-Checked Hardware Verification
 
@@ -20,7 +20,8 @@ All 11 manuscripts listed below are **research preprints published on Figshare a
 
 3. **[Exact memory requirements for retaining path irreversibility in finite Markov systems](https://doi.org/10.6084/m9.figshare.34023840.v1)**  
    Version-pinned DOI: [`10.6084/m9.figshare.34023840.v1`](https://doi.org/10.6084/m9.figshare.34023840.v1) · Preprint v1 · Published 2026-09-29 (UTC) · License: CC BY 4.0  
-   Bundled files in item: preprint PDF (`470,263` bytes) and reproducibility archive (`.zip`, `134,763` bytes).
+   Bundled files in item: preprint PDF (`470,263` bytes) and reproducibility archive (`.zip`, `134,763` bytes).  
+   - Companion dataset (v1, 2026-12-03 UTC, CC BY 4.0): [Supplementary data and reproducibility code for "Exact memory requirements for retaining path irreversibility in finite Markov systems"](https://doi.org/10.6084/m9.figshare.35205751.v1) ([`10.6084/m9.figshare.35205751.v1`](https://doi.org/10.6084/m9.figshare.35205751.v1))
 
 4. **[Finite-time boost-energy flux and switching-work contrast under matched Unruh–DeWitt coupling protocols](https://doi.org/10.6084/m9.figshare.34004454.v1)**  
    Version-pinned DOI: [`10.6084/m9.figshare.34004454.v1`](https://doi.org/10.6084/m9.figshare.34004454.v1) · Preprint v1 · Published 2026-09-27 (UTC) · License: CC BY 4.0  
@@ -56,10 +57,11 @@ All 11 manuscripts listed below are **research preprints published on Figshare a
     - Companion software (v1, 2026-09-09 UTC, MIT): [Reproducibility Code for Memory Kinetics and State-Dependent Contact in Finite Stochastic Predictors](https://doi.org/10.6084/m9.figshare.33472249.v1) ([`10.6084/m9.figshare.33472249.v1`](https://doi.org/10.6084/m9.figshare.33472249.v1))  
     - Companion dataset (v1, 2026-09-09 UTC, CC BY 4.0): [Reproducibility Data and Specifications for Memory Kinetics and State-Dependent Contact in Finite Stochastic Predictors](https://doi.org/10.6084/m9.figshare.33472243.v1) ([`10.6084/m9.figshare.33472243.v1`](https://doi.org/10.6084/m9.figshare.33472243.v1))
 
-## 3. Complete Version-Pinned DOI Index (All 17 Figshare Items)
+## 3. Complete Version-Pinned DOI Index (All 18 Figshare Items)
 
 | Published (UTC) | Item Type | Version-Pinned DOI | Title | License |
 |---|---|---|---|---|
+| 2026-12-03 | Dataset | [`10.6084/m9.figshare.35205751.v1`](https://doi.org/10.6084/m9.figshare.35205751.v1) | Supplementary data and reproducibility code for "Exact memory requirements for retaining path irreversibility in finite Markov systems" | CC BY 4.0 |
 | 2026-11-21 | Preprint | [`10.6084/m9.figshare.35069368.v3`](https://doi.org/10.6084/m9.figshare.35069368.v3) | Contract-Indexed State Reduction and Retirement in Audit Machines: A Certificate-Checked RTL Study | CC BY 4.0 |
 | 2026-09-29 | Preprint | [`10.6084/m9.figshare.34023840.v1`](https://doi.org/10.6084/m9.figshare.34023840.v1) | Exact memory requirements for retaining path irreversibility in finite Markov systems | CC BY 4.0 |
 | 2026-09-29 | Preprint | [`10.6084/m9.figshare.34020717.v1`](https://doi.org/10.6084/m9.figshare.34020717.v1) | Task-Preserving Operational Processes with Bounded Local Memory | CC BY 4.0 |
