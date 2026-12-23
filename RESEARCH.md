@@ -16,7 +16,7 @@ Each entry links to the report, tests or review. Status dates refer to the check
 </details>
 
 <details>
-<summary>Selected authored pull requests · 2 merged and 8 open listed below</summary>
+<summary>Selected authored pull requests · 3 merged and 7 open listed below</summary>
 
 ### Model serving
 
@@ -32,7 +32,7 @@ Taiko [pinned a commit containing the fix](https://github.com/taikoxyz/alethia-r
 
 ### AI evaluation and funding benchmarks
 
-**[`llm-jp-judge` #66](https://github.com/llm-jp/llm-jp-judge/pull/66)** — I [revised the patch](https://github.com/llm-jp/llm-jp-judge/pull/66#issuecomment-7977266057) on 23 December 2026 following [maintainer feedback](https://github.com/llm-jp/llm-jp-judge/pull/66#issuecomment-7945063223). If existing answers in `output.dir` record a different model name or their model cannot be verified from `metadata.json`, the proposed check stops generation before client initialization—even when overwriting is enabled—and asks for a different output directory, while preserving same-model resume. All 24 new `pytest` cases (72 total across the suite) passed locally on `a279247` against `v2.2.0` (`8d56cb3`); already mislabeled directories are not retroactively detected, and the PR is open awaiting further review.
+**[`llm-jp-judge` #66](https://github.com/llm-jp/llm-jp-judge/pull/66) · Merged into `dev/v2.2.1`.** Prevents reusing saved answers under another model’s name when an explicit `output.dir` is shared across runs. Following [maintainer feedback](https://github.com/llm-jp/llm-jp-judge/pull/66#issuecomment-7945063223), I [simplified the patch](https://github.com/llm-jp/llm-jp-judge/pull/66#issuecomment-7977266057) so that if existing answers record a different model name or their model cannot be verified from `metadata.json`, generation stops before client initialization—even when overwriting is enabled—and asks for a different output directory, while preserving same-model resume. All 24 new `pytest` cases (72 total across the suite) passed locally on `a279247` against `v2.2.0` (`8d56cb3`). A maintainer [approved](https://github.com/llm-jp/llm-jp-judge/pull/66#pullrequestreview-6473954040) and [merged the change](https://github.com/llm-jp/llm-jp-judge/commit/65009fc5355be1d5ef625b1c8cc09fe0aec14a4d) into [`dev/v2.2.1`](https://github.com/llm-jp/llm-jp-judge/pull/66#issuecomment-7981384091) on 23 December 2026 JST for the `v2.2.1` release (`main` will update on release; already mislabeled directories are not retroactively detected).
 
 **[Manifund `funding-bench` #1](https://github.com/manifund/funding-bench/pull/1)** — Built an offline diagnostic and unit tests comparing how proposal attribution and scoring windows affect a synthetic Timaeus prediction. Production scoring and data are unchanged; this demonstrates sensitivity to the assumptions, not an improvement in actual funding decisions or model rankings.
 
